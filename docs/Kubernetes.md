@@ -90,6 +90,18 @@ Container orchestration with Kubernetes — from first pods to production operat
 
 > Preparation for the new CKNE certification — CNI, services, ingress and Gateway API, network policy, and service mesh.
 
+[Mastering Elastic Kubernetes Service on AWS - Second Edition](https://learning.oreilly.com/library/view/-/9781806113873/)
+
+<img src="https://learning.oreilly.com/covers/9781806113873/800w/" width="380" height="550" />
+
+> Updated guide to designing, securing, and operating Amazon EKS clusters in production.
+
+[High-Performance Service Meshes](https://learning.oreilly.com/library/view/-/0642572444693/)
+
+<img src="https://learning.oreilly.com/covers/0642572444693/800w/" width="380" height="550" />
+
+> A short O'Reilly report on getting real performance out of a service mesh — architecture choices, overhead, and tuning.
+
 # ***Courses*** :computer:
 
 [Kubernetes: From Basics to Guru](https://learning.oreilly.com/course/kubernetes-from-basics/9780138268510/)
@@ -151,6 +163,18 @@ Container orchestration with Kubernetes — from first pods to production operat
 <img src="https://learning.oreilly.com/covers/9781808817311/800w/" width="380" height="550" />
 
 > Provision, secure, and operate EKS clusters end to end with Terraform.
+
+[Hands-On KubeVirt: Run Virtual Machines on Kubernetes](https://learning.oreilly.com/videos/-/9781811040737/)
+
+<img src="https://learning.oreilly.com/covers/9781811040737/800w/" width="380" height="550" />
+
+> Run and manage VMs alongside containers on Kubernetes with KubeVirt.
+
+[Hands-On Kubernetes: Weekend Project Series for Kubernetes](https://learning.oreilly.com/videos/-/9781811045138/)
+
+<img src="https://learning.oreilly.com/covers/9781811045138/800w/" width="380" height="550" />
+
+> Short, project-based weekend builds to cement core Kubernetes skills.
 
 # ***Resources*** :bookmark_tabs:
 

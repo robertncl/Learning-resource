@@ -78,6 +78,24 @@ Designing, building, and evolving fine-grained, independently deployable service
 
 > Neal Ford and Mark Richards on expressing and enforcing architecture decisions as code with fitness functions.
 
+[Message- and Event-Driven Systems with CQRS and Event Sourcing](https://learning.oreilly.com/library/view/-/9780137998654/)
+
+<img src="https://learning.oreilly.com/covers/9780137998654/800w/" width="380" height="550" />
+
+> Alex Lawrence's in-depth treatment of messaging, CQRS, and event sourcing for web and cloud architectures.
+
+[Building Distributed Applications that Work](https://learning.oreilly.com/library/view/-/9781633435124/)
+
+<img src="https://learning.oreilly.com/covers/9781633435124/800w/" width="380" height="550" />
+
+> Practical patterns for reliable distributed apps — communication, consistency, and failure handling.
+
+[Architecting Microservices with Spring Boot and Spring Cloud](https://learning.oreilly.com/library/view/-/9798868829406/)
+
+<img src="https://learning.oreilly.com/covers/9798868829406/800w/" width="380" height="550" />
+
+> Build and test a complete microservices architecture with Spring Boot and Spring Cloud.
+
 # ***Courses*** :computer:
 
 [Design Microservices Architecture with Patterns and Principles](https://learning.oreilly.com/course/design-microservices-architecture/9781805126782/)
@@ -109,6 +127,12 @@ Designing, building, and evolving fine-grained, independently deployable service
 <img src="https://learning.oreilly.com/covers/9781808811692/800w/" width="380" height="550" />
 
 > A short primer on the core microservice patterns — decomposition, communication, data, and resilience.
+
+[Software Architecture Superstream: Building Architectures for Agents (and Humans)](https://learning.oreilly.com/videos/-/0642572401023/)
+
+<img src="https://learning.oreilly.com/covers/0642572401023/800w/" width="380" height="550" />
+
+> Neal Ford and guests on how architecture changes when AI agents become first-class consumers and builders.
 
 # ***Free Learning Resources*** :free:
 

@@ -14,6 +14,18 @@ Provision and manage infrastructure through versioned, reviewable code — with 
 
 > Kief Morris's foundational, tool-agnostic guide to IaC principles and patterns for reliable, change-friendly infrastructure.
 
+[The AI-Driven Infrastructure as Code Handbook](https://learning.oreilly.com/library/view/-/9781808658259/)
+
+<img src="https://learning.oreilly.com/covers/9781808658259/800w/" width="380" height="550" />
+
+> Gourav Shah on using AI assistants and agents to write, review, and operate Terraform and Ansible code.
+
+[Claude Code for Infrastructure](https://learning.oreilly.com/library/view/-/9781808817519/)
+
+<img src="https://learning.oreilly.com/covers/9781808817519/800w/" width="380" height="550" />
+
+> Using Claude Code as an agentic partner for IaC — generating, refactoring, and validating infrastructure safely.
+
 ### Terraform & OpenTofu
 
 [Terraform: Up and Running, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098116736/) :star:
@@ -111,6 +123,12 @@ Provision and manage infrastructure through versioned, reviewable code — with 
 <img src="https://learning.oreilly.com/covers/9781808657559/800w/" width="380" height="550" />
 
 > Ansible automation for RHEL 9 following the RH294 curriculum — playbooks, roles, and managing fleets.
+
+[Terraform for DevOps: Azure Capstone + Generative AI](https://learning.oreilly.com/videos/-/9781811043356/)
+
+<img src="https://learning.oreilly.com/covers/9781811043356/800w/" width="380" height="550" />
+
+> A Terraform capstone on Azure, with generative AI used to speed up authoring and review.
 
 # ***Free Learning Resources*** :free:
 

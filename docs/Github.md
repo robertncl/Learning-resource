@@ -168,6 +168,12 @@ GitHub's AI pair programmer — these books and courses cover prompting, chat, a
 
 > Using Copilot and ChatGPT to generate test cases, automation scripts, and test data for QA work.
 
+[Getting Started with GitHub Copilot: Write and Improve Code with AI](https://learning.oreilly.com/videos/-/9781808827594/)
+
+<img src="https://learning.oreilly.com/covers/9781808827594/800w/" width="380" height="550" />
+
+> A quick, practical start with Copilot — completions, chat, and using it to refactor and test code.
+
 ### GitHub Enterprise & Administration
 
 [GitHub Enterprise - Certified](https://learning.oreilly.com/videos/github-enterprise/10202023VIDEOPAIML/) :star:

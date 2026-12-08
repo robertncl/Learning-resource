@@ -76,6 +76,18 @@ From first commands to kernel internals — a path through using, administering,
 
 > A short guide to using AI agents for routine Linux administration, diagnosis, and automation.
 
+[Mastering Ubuntu Server - Fifth Edition](https://learning.oreilly.com/library/view/-/9781807305079/)
+
+<img src="https://learning.oreilly.com/covers/9781807305079/800w/" width="380" height="550" />
+
+> Jay LaCroix's practical guide to deploying and administering Ubuntu Server, refreshed for the latest LTS.
+
+[Introduction to Linux Networking](https://learning.oreilly.com/library/view/-/9798868831416/)
+
+<img src="https://learning.oreilly.com/covers/9798868831416/800w/" width="380" height="550" />
+
+> A practical guide to Linux networking — interfaces, routing, namespaces, firewalls, and troubleshooting.
+
 ### Systems Programming & Kernel
 
 [Linux System Programming, 2nd Edition](https://learning.oreilly.com/library/view/linux-system-programming/9781449341527/) :star:
@@ -101,6 +113,12 @@ From first commands to kernel internals — a path through using, administering,
 <img src="https://learning.oreilly.com/covers/9781803232225/800w/" width="380" height="550" />
 
 > A hands-on guide to writing kernel modules and drivers, covering the modern kernel build, memory, and synchronization.
+
+[Embedded Linux Development Using Yocto Project - Fourth Edition](https://learning.oreilly.com/library/view/-/9781806695072/)
+
+<img src="https://learning.oreilly.com/covers/9781806695072/800w/" width="380" height="550" />
+
+> Building custom embedded Linux distributions with the Yocto Project, updated for current releases.
 
 # ***Courses*** :computer:
 
