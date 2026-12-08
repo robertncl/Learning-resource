@@ -106,6 +106,30 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 > Designing governed lakehouse data platforms on Azure Databricks, with generative AI built in.
 
+[Mastering Generative AI for Azure Developers](https://learning.oreilly.com/library/view/-/9780135475577/)
+
+<img src="https://learning.oreilly.com/covers/9780135475577/800w/" width="380" height="550" />
+
+> Microsoft Press guide to building intelligent apps with Azure's generative AI services.
+
+[Agentic Architectures on Azure](https://learning.oreilly.com/library/view/-/9798868832222/)
+
+<img src="https://learning.oreilly.com/covers/9798868832222/800w/" width="380" height="550" />
+
+> Reference architectures for production-grade AI agent systems built from Azure services.
+
+[The Data Engineer's Guide to Microsoft Fabric](https://learning.oreilly.com/library/view/-/0642572249151/)
+
+<img src="https://learning.oreilly.com/covers/0642572249151/800w/" width="380" height="550" />
+
+> Lakehouses, pipelines, and real-time analytics on Microsoft Fabric from a data engineer's perspective.
+
+[Azure SQL Hyperscale Unveiled](https://learning.oreilly.com/library/view/-/9798868834677/)
+
+<img src="https://learning.oreilly.com/covers/9798868834677/800w/" width="380" height="550" />
+
+> Bob Ward's deep dive into Azure SQL Hyperscale's architecture, scaling, and AI-ready features.
+
 ### AWS
 
 [AWS for Solutions Architects - Third Edition](https://learning.oreilly.com/library/view/-/9781836641933/)
@@ -201,6 +225,12 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 <img src="https://learning.oreilly.com/covers/9781394253128/800w/" width="380" height="550" />
 
 > A deep dive into instrumenting distributed cloud systems with the vendor-neutral OpenTelemetry standard.
+
+[Enterprise Cloud Strategy and Architecture in the Age of AI](https://learning.oreilly.com/library/view/-/9798868826160/)
+
+<img src="https://learning.oreilly.com/covers/9798868826160/800w/" width="380" height="550" />
+
+> Timeless principles and practical frameworks for architects shaping enterprise cloud strategy around AI.
 
 ### Finops
 
@@ -298,6 +328,12 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 > DP-700 exam preparation for Microsoft Fabric data engineering, with practice questions.
 
+[Enterprise AI Agent Development with Microsoft Foundry](https://learning.oreilly.com/videos/-/9781808819476/)
+
+<img src="https://learning.oreilly.com/covers/9781808819476/800w/" width="380" height="550" />
+
+> Trevoir Williams builds enterprise AI agents end to end on Microsoft Foundry.
+
 ### AWS
 
 [Amazon Web Services (AWS), 3rd Edition](https://learning.oreilly.com/course/amazon-web-services/9780137928521/)
@@ -329,6 +365,18 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 <img src="https://learning.oreilly.com/covers/9780136176626/800w/" width="380" height="550" />
 
 > Chad Smith's video collection on AWS core infrastructure — compute, storage, networking, and databases.
+
+[AWS Certified CloudOps Engineer - Associate (SOA-C03) - Pearson Cert Prep (Video)](https://learning.oreilly.com/videos/-/9780135910641/)
+
+<img src="https://learning.oreilly.com/covers/9780135910641/800w/" width="380" height="550" />
+
+> Mark Wilkins's video prep for the new SOA-C03 CloudOps Engineer exam (successor to SysOps Administrator).
+
+[Build & Secure GenAI Applications with AWS Bedrock: Bootcamp](https://learning.oreilly.com/videos/-/9781809203076/)
+
+<img src="https://learning.oreilly.com/covers/9781809203076/800w/" width="380" height="550" />
+
+> Hands-on bootcamp building and securing generative AI apps with Amazon Bedrock.
 
 ### Google cloud
 

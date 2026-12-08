@@ -56,6 +56,24 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 
 > Phillip Windley on designing application authorization — RBAC, ABAC, ReBAC, and policy engines.
 
+[Mastering DevSecOps](https://learning.oreilly.com/library/view/-/9798868832284/)
+
+<img src="https://learning.oreilly.com/covers/9798868832284/800w/" width="380" height="550" />
+
+> Secure software delivery from code to cloud — shifting security into every stage of the pipeline.
+
+[Practical MCP Security](https://learning.oreilly.com/library/view/-/9781807307578/)
+
+<img src="https://learning.oreilly.com/covers/9781807307578/800w/" width="380" height="550" />
+
+> Threats and defenses for Model Context Protocol servers and the AI agents that use them.
+
+[Securing Non-Human Identities for AI](https://learning.oreilly.com/library/view/-/9781807609498/)
+
+<img src="https://learning.oreilly.com/covers/9781807609498/800w/" width="380" height="550" />
+
+> Managing secrets, service accounts, and agent identities — the machine identities AI systems depend on.
+
 ### Azure Cloud Security
 
 [Microsoft Cybersecurity Architect Exam Ref SC-100 - Second Edition](https://learning.oreilly.com/library/view/-/9781836208518/) :star:
@@ -162,6 +180,24 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 
 > Cloud security from the attacker's perspective — attack paths through identity, misconfiguration, and workloads, and how to defend them.
 
+[Learning Cybersecurity Fundamentals](https://learning.oreilly.com/library/view/-/9798341623590/)
+
+<img src="https://learning.oreilly.com/covers/9798341623590/800w/" width="380" height="550" />
+
+> A clear O'Reilly introduction to core security concepts, threats, and controls.
+
+[Blue Team Handbook: SOC, SIEM, and Threat Hunting](https://learning.oreilly.com/library/view/-/9798341649958/)
+
+<img src="https://learning.oreilly.com/covers/9798341649958/800w/" width="380" height="550" />
+
+> Don Murdoch's practical field guide to running a SOC, tuning SIEM, and hunting threats.
+
+[CompTIA Security+ SY0-801 Certification Guide - Fourth Edition](https://learning.oreilly.com/library/view/-/9781808087554/)
+
+<img src="https://learning.oreilly.com/covers/9781808087554/800w/" width="380" height="550" />
+
+> Ian Neil's guide to the new Security+ SY0-801 exam.
+
 # ***Courses*** :computer:
 
 [AZ-500: Microsoft Azure Security Technologies](https://learning.oreilly.com/course/az-500-microsoft-azure/9781836207214/) :star:
@@ -223,6 +259,12 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 <img src="https://learning.oreilly.com/covers/9780135887837/800w/" width="380" height="550" />
 
 > Omar Santos on applying AI agents to security operations — and on securing those agents.
+
+[AI for Cybersecurity (Video Collection)](https://learning.oreilly.com/videos/-/9780136193739/)
+
+<img src="https://learning.oreilly.com/covers/9780136193739/800w/" width="380" height="550" />
+
+> Omar Santos, Tim Warner, and William Easttom on using AI for defense — and securing AI systems themselves.
 
 # ***Resources*** :bookmark_tabs:
 

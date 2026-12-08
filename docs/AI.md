@@ -20,6 +20,12 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Builds the linear algebra, calculus, probability, and optimization you need to understand and apply AI with confidence.
 
+[Grokking Statistics](https://learning.oreilly.com/library/view/-/9781633434769/)
+
+<img src="https://learning.oreilly.com/covers/9781633434769/800w/" width="380" height="550" />
+
+> Thomas Nield's illustrated, intuition-first tour of the statistics every ML practitioner leans on.
+
 ### Machine Learning & Deep Learning
 
 [Hands-On Machine Learning with Scikit-Learn and PyTorch](https://learning.oreilly.com/library/view/-/9798341607972/) :star:
@@ -114,6 +120,30 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Laurence Moroney on when and how to fine-tune models — data preparation, parameter-efficient methods, and evaluating the results.
 
+[Build a DeepSeek Model (From Scratch)](https://learning.oreilly.com/library/view/-/9781633434325/)
+
+<img src="https://learning.oreilly.com/covers/9781633434325/800w/" width="380" height="550" />
+
+> Hands-on rebuild of a DeepSeek-style LLM — mixture-of-experts, multi-head latent attention, and reasoning training, step by step.
+
+[Reinforcement Learning for Large Language Models](https://learning.oreilly.com/library/view/-/9781807306793/)
+
+<img src="https://learning.oreilly.com/covers/9781807306793/800w/" width="380" height="550" />
+
+> RLHF, DPO, and reward-based post-training explained and implemented for aligning and improving LLMs.
+
+[Building LLM Applications with DSPy](https://learning.oreilly.com/library/view/-/9781633435018/)
+
+<img src="https://learning.oreilly.com/covers/9781633435018/800w/" width="380" height="550" />
+
+> Program LLM pipelines instead of hand-tuning prompts — DSPy signatures, modules, and optimizers in practice.
+
+[Prompt Engineering in Practice](https://learning.oreilly.com/library/view/-/9781633436305/)
+
+<img src="https://learning.oreilly.com/covers/9781633436305/800w/" width="380" height="550" />
+
+> Practical, test-driven prompt design patterns for getting reliable output from modern LLMs.
+
 ### AI Agents
 
 [An Illustrated Guide to AI Agents](https://learning.oreilly.com/library/view/-/9798341662681/) :star:
@@ -193,6 +223,18 @@ A curated path through modern artificial intelligence — from the math foundati
 <img src="https://learning.oreilly.com/covers/0642572243906/800w/" width="380" height="550" />
 
 > Designing the shared platform layer for agents at an organization — runtimes, tool registries, identity, observability, and governance.
+
+[Multi-Agent AI Engineering](https://learning.oreilly.com/library/view/-/9781806690879/)
+
+<img src="https://learning.oreilly.com/covers/9781806690879/800w/" width="380" height="550" />
+
+> Co-written by AutoGen's co-creator — designing, orchestrating, and evaluating systems of cooperating AI agents.
+
+[MCP Engineering Handbook](https://learning.oreilly.com/library/view/-/9781806025831/)
+
+<img src="https://learning.oreilly.com/covers/9781806025831/800w/" width="380" height="550" />
+
+> Building, securing, and operating Model Context Protocol servers and clients for production agent tooling.
 
 ### AI Engineering & Production
 
@@ -286,6 +328,24 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Interview preparation for AI/ML engineering roles — LLM fundamentals, system design, and worked practice questions.
 
+[AI Inference at Scale](https://learning.oreilly.com/library/view/-/0642572392468/)
+
+<img src="https://learning.oreilly.com/covers/0642572392468/800w/" width="380" height="550" />
+
+> A concise O'Reilly report on serving LLMs efficiently and cost-effectively at production scale.
+
+[CUDA for LLMs](https://learning.oreilly.com/library/view/-/9781633434899/)
+
+<img src="https://learning.oreilly.com/covers/9781633434899/800w/" width="380" height="550" />
+
+> GPU programming from first principles to the kernels that make transformer training and inference fast.
+
+[RAG-Ready Patterns for Data Platforms](https://learning.oreilly.com/library/view/-/0642572260507/)
+
+<img src="https://learning.oreilly.com/covers/0642572260507/800w/" width="380" height="550" />
+
+> Data-platform patterns for chunking, embedding, indexing, and governing enterprise data so RAG actually works.
+
 # ***Courses*** :computer:
 
 [The Essential Machine Learning Foundations: Math, Probability, Statistics, and Computer Science (Video Collection)](https://learning.oreilly.com/course/the-essential-machine/9780137903245/)
@@ -377,6 +437,24 @@ A curated path through modern artificial intelligence — from the math foundati
 <img src="https://learning.oreilly.com/covers/0642572416713/800w/" width="380" height="550" />
 
 > Tim O'Reilly, Addy Osmani, Gene Kim and others on building with open-weight models and open-source AI tooling.
+
+[Spec-Driven Development for Agentic AI](https://learning.oreilly.com/videos/-/9780135995624/)
+
+<img src="https://learning.oreilly.com/covers/9780135995624/800w/" width="380" height="550" />
+
+> Write specs first, then let coding agents implement against them — a disciplined workflow for AI-assisted delivery.
+
+[Production AI Agents with MLflow: AgentOps Techniques for Evaluation, Observability, and Deployment](https://learning.oreilly.com/videos/-/9780136173045/)
+
+<img src="https://learning.oreilly.com/covers/9780136173045/800w/" width="380" height="550" />
+
+> AgentOps end to end — tracing, evaluating, and deploying agents with MLflow.
+
+[Agentic AI for Real-World Work (Video Collection)](https://learning.oreilly.com/videos/-/9780136194163/)
+
+<img src="https://learning.oreilly.com/covers/9780136194163/800w/" width="380" height="550" />
+
+> Pearson collection from Sinan Ozdemir, Paul Deitel, Omar Santos, and others on building and applying AI agents.
 
 # ***Free Learning Resources*** :free:
 

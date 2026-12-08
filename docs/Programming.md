@@ -50,6 +50,24 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > How to give and receive effective code reviews that improve quality without slowing teams down.
 
+[Head First Algorithms and Data Structures](https://learning.oreilly.com/library/view/-/9781098174071/)
+
+<img src="https://learning.oreilly.com/covers/9781098174071/800w/" width="380" height="550" />
+
+> The Head First treatment of algorithms and data structures — visual, hands-on, and beginner-friendly.
+
+[Fabulous Adventures in Data Structures and Algorithms](https://learning.oreilly.com/library/view/-/9781633435032/)
+
+<img src="https://learning.oreilly.com/covers/9781633435032/800w/" width="380" height="550" />
+
+> Eric Lippert explores clever, lesser-known data structures and algorithms with wit and depth.
+
+[The Book of Debugging](https://learning.oreilly.com/library/view/-/0642572381028/)
+
+<img src="https://learning.oreilly.com/covers/0642572381028/800w/" width="380" height="550" />
+
+> A systematic approach to finding and fixing bugs — mindset, techniques, and tools.
+
 ### Python
 
 [Python Crash Course, 3rd Edition](https://learning.oreilly.com/library/view/python-crash-course/9781098156664/) :star:
@@ -105,6 +123,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9798341661622/800w/" width="380" height="550" />
 
 > Reuven Lerner teaches Python to newcomers with an AI assistant at their side — prompting for code and still understanding it.
+
+[Python 3 - Second Edition](https://learning.oreilly.com/library/view/-/9781808828270/)
+
+<img src="https://learning.oreilly.com/covers/9781808828270/800w/" width="380" height="550" />
+
+> Rheinwerk's comprehensive Python 3 reference and tutorial, from basics to advanced topics.
 
 ### JavaScript & TypeScript
 
@@ -203,6 +227,36 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9781807424459/800w/" width="380" height="550" />
 
 > Building production Next.js apps — rendering strategies, data fetching, routing, and deployment.
+
+[JavaScript - Second Edition](https://learning.oreilly.com/library/view/-/9781808816796/)
+
+<img src="https://learning.oreilly.com/covers/9781808816796/800w/" width="380" height="550" />
+
+> Philip Ackermann's comprehensive modern JavaScript guide for browser and Node.js.
+
+[How Not to Node.js](https://learning.oreilly.com/library/view/-/9781836648499/)
+
+<img src="https://learning.oreilly.com/covers/9781836648499/800w/" width="380" height="550" />
+
+> Learn Node.js by its common mistakes — async pitfalls, performance traps, and safer patterns.
+
+[Building Agentic AI Apps with Next.js and TypeScript](https://learning.oreilly.com/library/view/-/9781806700936/)
+
+<img src="https://learning.oreilly.com/covers/9781806700936/800w/" width="380" height="550" />
+
+> Build full-stack AI agent applications with Next.js and TypeScript.
+
+[Pro Spring 7 Volume I](https://learning.oreilly.com/library/view/-/9798868825927/)
+
+<img src="https://learning.oreilly.com/covers/9798868825927/800w/" width="380" height="550" />
+
+> The in-depth guide to Spring Framework 7 core components and configuration for backend applications.
+
+[Spring Boot and Angular - Second Edition](https://learning.oreilly.com/library/view/-/9781806114016/)
+
+<img src="https://learning.oreilly.com/covers/9781806114016/800w/" width="380" height="550" />
+
+> Full-stack development pairing a Spring Boot backend with an Angular frontend.
 
 ### Java
 
@@ -310,6 +364,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > The updated Manning classic from Bill Kennedy and coauthors — Go's types, concurrency, and standard library in practice.
 
+[Building AI Agents in Go](https://learning.oreilly.com/library/view/-/9781809310866/)
+
+<img src="https://learning.oreilly.com/covers/9781809310866/800w/" width="380" height="550" />
+
+> Design and build LLM-powered AI agents in idiomatic Go — tools, memory, and orchestration.
+
 # ***Courses*** :computer:
 
 ### General & Foundations
@@ -351,6 +411,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9781808659133/800w/" width="380" height="550" />
 
 > Andrei Neagoie's long-form bootcamp from Python basics to web development, automation, and testing.
+
+[Python for Data Science & AI (Video Collection)](https://learning.oreilly.com/videos/-/9780136192329/)
+
+<img src="https://learning.oreilly.com/covers/9780136192329/800w/" width="380" height="550" />
+
+> Pearson collection covering Python for data analysis, statistics, and AI workflows.
 
 ### JavaScript & TypeScript
 
@@ -401,6 +467,18 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9781808728419/800w/" width="380" height="550" />
 
 > End-to-end browser testing with Playwright and JavaScript, from first test to CI integration.
+
+[Next.js Fundamentals: Build a Full-Stack App with React](https://learning.oreilly.com/videos/-/9781808826696/)
+
+<img src="https://learning.oreilly.com/covers/9781808826696/800w/" width="380" height="550" />
+
+> Build a full-stack React app with Next.js — routing, data fetching, and deployment.
+
+[Java Fundamentals with Paul Deitel, 3rd Edition](https://learning.oreilly.com/videos/-/9780135353134/)
+
+<img src="https://learning.oreilly.com/covers/9780135353134/800w/" width="380" height="550" />
+
+> Paul Deitel's live-code video course on modern Java, from fundamentals to recent language features.
 
 ### Java
 

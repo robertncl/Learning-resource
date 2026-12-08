@@ -82,6 +82,12 @@ DevOps unites development and operations through automation, fast feedback, and 
 
 > Boards, Repos, Pipelines, and Artifacts — planning and shipping software end to end with Azure DevOps.
 
+[Designing and Implementing Microsoft DevOps Solutions AZ-400 Certification Guide](https://learning.oreilly.com/library/view/-/9781836642411/)
+
+<img src="https://learning.oreilly.com/covers/9781836642411/800w/" width="380" height="550" />
+
+> Exam-aligned guide to AZ-400 — Azure DevOps and GitHub pipelines, release strategy, and DevSecOps.
+
 ### SRE, Observability & Platform Engineering
 
 [Observability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098179915/)
@@ -131,6 +137,12 @@ DevOps unites development and operations through automation, fast feedback, and 
 <img src="https://learning.oreilly.com/covers/9781806386659/800w/" width="380" height="550" />
 
 > Adding AI agents to an internal developer platform for self-service provisioning, troubleshooting, and governance.
+
+[Integrating AI into Site Reliability Engineering](https://learning.oreilly.com/library/view/-/9798868833205/)
+
+<img src="https://learning.oreilly.com/covers/9798868833205/800w/" width="380" height="550" />
+
+> Applying AI to incident detection, triage, and toil reduction in SRE and IT operations.
 
 # ***Courses*** :computer:
 
@@ -187,6 +199,18 @@ DevOps unites development and operations through automation, fast feedback, and 
 <img src="https://learning.oreilly.com/covers/9781808819513/800w/" width="380" height="550" />
 
 > A hands-on course on administering Azure DevOps organizations — projects, permissions, process templates, and governance.
+
+[Mastering GitOps with Argo CD, Helm, and Kustomize](https://learning.oreilly.com/videos/-/9781809313225/)
+
+<img src="https://learning.oreilly.com/covers/9781809313225/800w/" width="380" height="550" />
+
+> Build a GitOps delivery workflow with Argo CD, packaging apps with Helm and Kustomize.
+
+[DevSecOps Real-World Project: Secure CI/CD on Amazon EKS](https://learning.oreilly.com/videos/-/9781809313768/)
+
+<img src="https://learning.oreilly.com/covers/9781809313768/800w/" width="380" height="550" />
+
+> A project-based build of a secure CI/CD pipeline — scanning, policy, and deployment to EKS.
 
 # ***Free Learning Resources*** :free:
 
