@@ -4,6 +4,57 @@
 
 DevOps unites development and operations through automation, fast feedback, and a culture of shared ownership. Start with the story-driven culture books, move into continuous delivery, then go deep on reliability, observability, and platform engineering. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+### Stage 1 · Beginner
+
+See why DevOps exists, then ship something end to end.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [The Phoenix Project](https://learning.oreilly.com/library/view/-/9781457191350/) | Book · 384 pp | A novel, so it's an easy start. Makes flow, bottlenecks and feedback stick. |
+| 2 | [Fundamentals of DevOps and Software Delivery](https://learning.oreilly.com/library/view/-/9781098174583/) | Book · 552 pp | Takes code from a laptop to production by hand. O'Reilly's most popular DevOps book. |
+| 3 | [Practical DevOps Bootcamp for All](https://learning.oreilly.com/videos/-/9781806026418/) | Video · 15 h | Project work across version control, CI/CD, containers and IaC. |
+
+**Move on when** you can build, test and deploy a small app through a pipeline you wrote.
+
+### Stage 2 · Intermediate
+
+Learn the practices behind fast, safe delivery, and the evidence for them.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 4 | [The DevOps Handbook, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098182281/) | Book · 528 pp | The practitioner's playbook for flow, feedback and continual learning. |
+| 5 | [Accelerate](https://learning.oreilly.com/library/view/-/9781457191435/) | Book · 288 pp | The research behind the four DORA metrics; tells you what to measure. |
+| 6 | [Continuous Delivery](https://learning.oreilly.com/library/view/-/9780321670250/) | Book · 512 pp | Still the deepest treatment of deployment pipelines. From 2010, so read it for principles, not tools. |
+
+**Move on when** you can measure your team's delivery performance and name its main constraint.
+
+### Stage 3 · Advanced
+
+Run production systems reliably.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 7 | [Site Reliability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/-/9798341607675/) | Book · 796 pp | Google's updated account of SLOs, error budgets and incident response. |
+| 8 | [The Site Reliability Workbook](https://learning.oreilly.com/library/view/-/9781492029496/) | Book · 512 pp | Worked examples for putting SLOs and alerting into practice. Written to accompany the first edition. |
+| 9 | [Observability Engineering, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098179915/) | Book · 632 pp | Debugging unknown problems with high-cardinality events rather than dashboards. |
+
+**Move on when** you own an SLO, alert on its error budget, and have led a blameless postmortem.
+
+### Stage 4 · Expert
+
+Scale good practice across many teams.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 10 | [Platform Engineering](https://learning.oreilly.com/library/view/-/9781098153632/) | Book · 324 pp | Building an internal platform as a product, including the people problems. |
+| 11 | [Software Engineering at Google](https://learning.oreilly.com/library/view/-/9781492082781/) | Book · 602 pp | What changes when code has to last decades and serve thousands of engineers. |
+
+**Move on when** other teams choose your platform because it's the easiest way to ship.
+
 # ***Books*** :books:
 
 ### Culture & Foundations
@@ -86,7 +137,7 @@ DevOps unites development and operations through automation, fast feedback, and 
 
 <img src="https://learning.oreilly.com/covers/9781836642411/800w/" width="380" height="550" />
 
-> Exam-aligned guide to AZ-400 — Azure DevOps and GitHub pipelines, release strategy, and DevSecOps.
+> Exam-aligned guide to AZ-400 — Azure DevOps and GitHub pipelines, release strategy, and DevSecOps. Microsoft retires the exam on 1 February 2027.
 
 ### SRE, Observability & Platform Engineering
 
@@ -120,7 +171,13 @@ DevOps unites development and operations through automation, fast feedback, and 
 
 > The long-awaited update to Google's SRE book — a decade of new practice on SLOs, incident response, and reliability at scale.
 
-[Platform Engineering at Google](https://learning.oreilly.com/library/view/-/9781098169428/)
+[The Site Reliability Workbook](https://learning.oreilly.com/library/view/-/9781492029496/)
+
+<img src="https://learning.oreilly.com/covers/9781492029496/800w/" width="380" height="550" />
+
+> Google's hands-on companion to the original SRE book — worked examples for SLOs, alerting, toil, and on-call.
+
+[Platform Engineering at Google](https://learning.oreilly.com/library/view/-/9781098169428/) — *forthcoming, due Jun 2027*
 
 <img src="https://learning.oreilly.com/covers/9781098169428/800w/" width="380" height="550" />
 

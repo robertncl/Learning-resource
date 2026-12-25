@@ -4,6 +4,58 @@
 
 Container orchestration with Kubernetes — from first pods to production operations, patterns, networking, and the CKA/CKAD/CKS certifications. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+You should be at ease in a Linux shell; if not, start with the [Linux path](Linux.html).
+
+### Stage 1 · Beginner
+
+Learn containers first, then the core objects.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [Docker Deep Dive - Fifth Edition](https://learning.oreilly.com/library/view/-/9781806024032/) | Book · 308 pp | Kubernetes makes little sense until containers do. |
+| 2 | [The Kubernetes Book - Third Edition](https://learning.oreilly.com/library/view/-/9781805806639/) | Book · 341 pp | Short, clear and regularly updated. |
+
+**Move on when** you can containerise an app and run it behind a Service.
+
+### Stage 2 · Intermediate
+
+Build and deploy real applications.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [Kubernetes in Action, Second Edition](https://learning.oreilly.com/library/view/-/9781617297618/) | Book · 688 pp | The most thorough explanation of how it all works, updated in 2026. |
+| 4 | [Certified Kubernetes Application Developer (CKAD) Study Guide, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098152857/) | Book · 366 pp | Exercises that build speed with kubectl. |
+
+**Move on when** you can pass CKAD-style tasks against the clock.
+
+### Stage 3 · Advanced
+
+Operate clusters and design for them.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 5 | [Certified Kubernetes Administrator (CKA) Study Guide, 2nd Edition](https://learning.oreilly.com/library/view/-/9798341608399/) | Book · 392 pp | Cluster administration and troubleshooting, for the current exam. |
+| 6 | [Kubernetes Patterns, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098131678/) | Book · 392 pp | Reusable designs for workloads that behave well. |
+| 7 | [Networking and Kubernetes](https://learning.oreilly.com/library/view/-/9781492081647/) | Book · 338 pp | How packets really move. From 2021, so pair it with the Gateway API docs. |
+
+**Move on when** you can upgrade a cluster and debug a broken one without a guide.
+
+### Stage 4 · Expert
+
+Secure and scale clusters for many teams.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 8 | [Certified Kubernetes Security Specialist (CKS)](https://learning.oreilly.com/videos/-/9780138296537/) | Video · 20 h | Hardening, supply chain and runtime security. The CKS exam requires a CKA. |
+| 9 | [Kubernetes – An Enterprise Guide - Third Edition](https://learning.oreilly.com/library/view/-/9781835086957/) | Book · 682 pp | Identity, multitenancy, policy and platform building. |
+| 10 | [Generative AI on Kubernetes](https://learning.oreilly.com/library/view/-/9781098171919/) | Book · 406 pp | GPU scheduling and model serving: today's hardest workloads. |
+
+**Move on when** you can run a shared, multi-tenant platform and pass its security review.
+
 # ***Books*** :books:
 
 [Kubernetes: Up and Running, 3rd Edition](https://learning.oreilly.com/library/view/kubernetes-up-and/9781098110192/) :star:
@@ -78,13 +130,13 @@ Container orchestration with Kubernetes — from first pods to production operat
 
 > Run and serve LLMs and generative-AI workloads on Kubernetes — GPUs, model serving, and scaling.
 
-[Kubernetes Everywhere: Managing Professional Kubernetes Clusters and Applications](https://learning.oreilly.com/library/view/-/9780137944040/)
+[Kubernetes Everywhere: Managing Professional Kubernetes Clusters and Applications](https://learning.oreilly.com/library/view/-/9780137944040/) — *forthcoming, due Apr 2027*
 
 <img src="https://learning.oreilly.com/covers/9780137944040/800w/" width="380" height="550" />
 
 > Christopher Negus on running production Kubernetes across clouds, on-prem, and the edge.
 
-[Certified Kubernetes Networking Engineer (CKNE) Study Guide](https://learning.oreilly.com/library/view/-/0642572383350/)
+[Certified Kubernetes Networking Engineer (CKNE) Study Guide](https://learning.oreilly.com/library/view/-/0642572383350/) — *forthcoming, due Jan 2028*
 
 <img src="https://learning.oreilly.com/covers/0642572383350/800w/" width="380" height="550" />
 

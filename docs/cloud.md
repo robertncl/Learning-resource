@@ -4,6 +4,69 @@
 
 Resources for designing, building, and running cloud systems — with a primary focus on **Microsoft Azure**, followed by AWS, Google Cloud, vendor-neutral multicloud foundations, and the cost discipline of FinOps. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+**Azure** is the main path. AWS and Google Cloud have a condensed version after it, and the expert stage applies to all three.
+
+### Stage 1 · Beginner
+
+Learn the core services and how Azure is organised.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [Microsoft Azure Fundamentals (AZ-900) Certification Course, 2nd Edition](https://learning.oreilly.com/videos/-/0642572070052/) | Video · 5 h | The quickest overview, and the most popular Azure course on O'Reilly. |
+| 2 | [Azure Fundamentals (AZ-900) Study Guide](https://learning.oreilly.com/library/view/-/9781098167813/) | Book · 360 pp | Published in 2026 and mapped to the exam objectives. |
+| 3 | [Learning Microsoft Azure](https://learning.oreilly.com/library/view/-/9781098113315/) | Book · 480 pp | Moves from concepts to building. From 2023; a second edition is due in May 2027. |
+
+**Move on when** you can pass AZ-900 and deploy a web app with storage from the portal and the CLI.
+
+### Stage 2 · Intermediate
+
+Operate Azure day to day, and build on it.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 4 | [AZ-104 - Microsoft Azure Administrator - A Prep Course](https://learning.oreilly.com/videos/-/9781806381791/) | Video · 13 h | The most popular AZ-104 course on O'Reilly, from KodeKloud. |
+| 5 | [Exam Ref AZ-104 Microsoft Azure Administrator Certification and Beyond](https://learning.oreilly.com/library/view/-/9781805122852/) | Book · 824 pp | Depth on identity, governance, storage, compute and networking. |
+| 6 | [Azure for Developers - Third Edition](https://learning.oreilly.com/library/view/-/9781836203513/) | Book · 584 pp | The developer's side: web apps, functions, messaging and containers. |
+
+**Move on when** you can pass AZ-104 and manage a multi-subscription environment without the portal.
+
+### Stage 3 · Advanced
+
+Design complete solutions.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 7 | [Azure Architecture Explained](https://learning.oreilly.com/library/view/-/9781837634811/) | Book · 446 pp | How identity, networking, data and application design fit together. |
+| 8 | [Designing Microsoft Azure Infrastructure Solutions (AZ-305)](https://learning.oreilly.com/videos/-/9781836200659/) | Video · 19 h | Turns requirements into designs, following the architect exam. |
+| 9 | [Azure Network Engineer Associate (AZ-700) Certification Course](https://learning.oreilly.com/videos/-/0642572086336/) | Video · 11 h | Networking is where many Azure designs go wrong; this goes deep. |
+
+**Move on when** you can defend a landing-zone design on cost, security and resilience.
+
+### Stage 4 · Expert
+
+Weigh trade-offs across systems, vendors and budgets.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 10 | [The Azure Cloud Native Architecture Mapbook - Second Edition](https://learning.oreilly.com/library/view/-/9781805805052/) | Book · 436 pp | Maps architecture decisions to Azure services, for working architects. |
+| 11 | [Designing Data-Intensive Applications, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098119058/) | Book · 672 pp | The principles beneath every cloud data service, fully revised in 2026. |
+| 12 | [Cloud FinOps, 2nd Edition](https://learning.oreilly.com/library/view/-/9781492098348/) | Book · 456 pp | Makes cost an engineering concern across an organisation. |
+
+**Move on when** you can say why a design will fail, and what it will cost, before it's built.
+
+### AWS and Google Cloud, condensed
+
+| Level | AWS | Google Cloud |
+|---|---|---|
+| **Beginner** | [AWS Certified Cloud Practitioner (CLF-C02)](https://learning.oreilly.com/videos/-/9780138314934/) (Video · 10 h) | [Visualizing Google Cloud](https://learning.oreilly.com/library/view/-/9781119816324/) (Book · 256 pp) |
+| **Intermediate** | [AWS Certified Solutions Architect Associate (SAA-C03)](https://learning.oreilly.com/videos/-/9780138057374/) (Video · 8 h) | [Google Cloud Platform Associate Cloud Engineer](https://learning.oreilly.com/videos/-/9780138300241/) (Video · 7 h) |
+| **Advanced** | [AWS for Solutions Architects - Third Edition](https://learning.oreilly.com/library/view/-/9781836641933/) (Book · 788 pp) | [Google Professional Cloud Architect Study Guide](https://learning.oreilly.com/library/view/-/9781098154752/) (Book · 590 pp) |
+| **Expert** | [System Design on AWS](https://learning.oreilly.com/library/view/-/9781098146887/) (Book · 612 pp), then picks 11 and 12 above | Picks 11 and 12 above |
+
 # ***Books*** :books:
 
 ### Azure :star:
@@ -46,12 +109,6 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 > A practical, code-first tour of building apps on Azure — web apps, functions, storage, messaging, and containers.
 
-[Microsoft Certified Azure Developer Associate (AZ-204) Study Guide](https://learning.oreilly.com/library/view/-/9781098173487/)
-
-<img src="https://learning.oreilly.com/covers/9781098173487/800w/" width="380" height="550" />
-
-> Developer-focused exam prep for AZ-204 — building, deploying, securing, and monitoring Azure solutions.
-
 [Exam Ref AZ-104 Microsoft Azure Administrator Certification and Beyond - Third Edition](https://learning.oreilly.com/library/view/-/9781805122852/)
 
 <img src="https://learning.oreilly.com/covers/9781805122852/800w/" width="380" height="550" />
@@ -63,12 +120,6 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 <img src="https://learning.oreilly.com/covers/9798341623279/800w/" width="380" height="550" />
 
 > Build enterprise generative-AI applications on Azure OpenAI and the broader Azure AI stack.
-
-[Azure AI Engineer Associate (AI-102) Study Guide](https://learning.oreilly.com/library/view/-/9781098169251/)
-
-<img src="https://learning.oreilly.com/covers/9781098169251/800w/" width="380" height="550" />
-
-> Prepares you to design and implement Azure AI solutions (vision, language, OpenAI) for the AI-102 certification.
 
 [Cloud Observability with Azure Monitor](https://learning.oreilly.com/library/view/cloud-observability-with/9781835881187/)
 
@@ -88,7 +139,7 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 > A worked-example guide to building data-integration and ETL pipelines with Azure Data Factory.
 
-[Learning Microsoft Azure, 2nd Edition](https://learning.oreilly.com/library/view/-/0642572274276/)
+[Learning Microsoft Azure, 2nd Edition](https://learning.oreilly.com/library/view/-/0642572274276/) — *forthcoming, due May 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572274276/800w/" width="380" height="550" />
 
@@ -170,6 +221,12 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 > The official preparation guide for Google Cloud's Professional ML Engineer certification.
 
+[Visualizing Google Cloud](https://learning.oreilly.com/library/view/-/9781119816324/)
+
+<img src="https://learning.oreilly.com/covers/9781119816324/800w/" width="380" height="550" />
+
+> Priyanka Vergadia's illustrated tour of Google Cloud's services and when to use each — an easy first book.
+
 [GenAI on Google Cloud](https://learning.oreilly.com/library/view/-/9798341623842/)
 
 <img src="https://learning.oreilly.com/covers/9798341623842/800w/" width="380" height="550" />
@@ -184,11 +241,11 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 ### Multicloud
 
-[Designing Data-Intensive Applications](https://learning.oreilly.com/library/view/-/9781491903063/) :star:
+[Designing Data-Intensive Applications, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098119058/) :star:
 
-<img src="https://learning.oreilly.com/covers/9781491903063/800w/" width="380" height="550" />
+<img src="https://learning.oreilly.com/covers/9781098119058/800w/" width="380" height="550" />
 
-> Martin Kleppmann's modern classic on the principles behind reliable, scalable, maintainable data systems — essential reading for any cloud architect.
+> Martin Kleppmann and Chris Riccomini's 2026 revision of the modern classic on reliable, scalable, maintainable data systems — essential reading for any cloud architect.
 
 [Cloud Computing: Concepts, Technology, Security, and Architecture, 2nd Edition](https://learning.oreilly.com/library/view/cloud-computing-concepts/9780138052287/)
 
@@ -274,17 +331,17 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 
 > A lab-heavy AZ-104 course that builds administrator skills through realistic hands-on scenarios.
 
+[AZ-104 - Microsoft Azure Administrator - A Prep Course](https://learning.oreilly.com/videos/-/9781806381791/)
+
+<img src="https://learning.oreilly.com/covers/9781806381791/800w/" width="380" height="550" />
+
+> KodeKloud's popular AZ-104 course — identity, governance, storage, compute, networking, and monitoring.
+
 [Exam AZ-104 Microsoft Azure Administrator (Video), 2nd Edition](https://learning.oreilly.com/videos/-/9780137590001/)
 
 <img src="https://learning.oreilly.com/covers/9780137590001/800w/" width="380" height="550" />
 
 > Administration training mapped to the AZ-104 exam — identity, storage, compute, and networking.
-
-[AZ-204 Developing Solutions for Microsoft Azure](https://learning.oreilly.com/course/az-204-developing-solutions/9781838989293/)
-
-<img src="https://learning.oreilly.com/covers/9781838989293/800w/" width="380" height="550" />
-
-> Developer-focused prep for AZ-204 — building, deploying, and securing apps on Azure services.
 
 [Designing Microsoft Azure Infrastructure Solutions (AZ-305)](https://learning.oreilly.com/course/designing-microsoft-azure/9781836200659/)
 
@@ -297,12 +354,6 @@ The primary focus of this collection. Work top-down: start with fundamentals and
 <img src="https://learning.oreilly.com/covers/0642572086336/800w/" width="380" height="550" />
 
 > A deep dive into Azure networking — virtual networks, load balancing, private connectivity, and the AZ-700 exam.
-
-[AZ-500: Microsoft Azure Security Technologies](https://learning.oreilly.com/course/az-500-microsoft-azure/9781836207214/)
-
-<img src="https://learning.oreilly.com/covers/9781836207214/800w/" width="380" height="550" />
-
-> Security-focused training for AZ-500, covering identity protection, platform security, and threat management.
 
 [Azure Kubernetes Service (AKS) Essentials: Cloud Kubernetes for Developers and IT Professionals](https://learning.oreilly.com/course/azure-kubernetes-service/0636920982777/)
 

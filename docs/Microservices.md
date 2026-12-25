@@ -4,6 +4,59 @@
 
 Designing, building, and evolving fine-grained, independently deployable services — and the distributed-systems foundations beneath them. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+You should have built and deployed at least one ordinary web application before starting.
+
+### Stage 1 · Beginner
+
+Learn the architectural choices before picking this one.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [Fundamentals of Software Architecture, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098175504/) | Book · 546 pp | Compares architecture styles honestly, including when not to use microservices. |
+| 2 | [Design Microservices Architecture with Patterns and Principles](https://learning.oreilly.com/videos/-/9781805126782/) | Video · 17 h | Evolves one design step by step, from monolith to microservices. |
+
+**Move on when** you can argue for a monolith and for microservices on the same problem.
+
+### Stage 2 · Intermediate
+
+Design and build services.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [Building Microservices, 2nd Edition](https://learning.oreilly.com/library/view/-/9781492034018/) | Book · 612 pp | The field's reference text, and O'Reilly's most popular book on the subject. |
+| 4 | [Microservices Patterns](https://learning.oreilly.com/library/view/-/9781617294549/) | Book · 520 pp | Sagas, API composition and CQRS with working examples. From 2018; the patterns hold. |
+| 5 | [Master Microservices with Spring Boot and Spring Cloud](https://learning.oreilly.com/videos/-/9781789132779/) | Video · 26 h | Puts it into code. Skip it if you don't use Java. |
+
+**Move on when** you've split a feature into services that deploy independently.
+
+### Stage 3 · Advanced
+
+Migrate, decouple, and handle change.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 6 | [Monolith to Microservices](https://learning.oreilly.com/library/view/-/9781492047834/) | Book · 272 pp | Incremental migration patterns, including the database. |
+| 7 | [Building Event-Driven Microservices, 2nd Edition](https://learning.oreilly.com/library/view/-/9798341622180/) | Book · 484 pp | Events, data contracts and stream processing. |
+| 8 | [Designing Distributed Systems, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098156343/) | Book · 220 pp | Compact patterns for container-based systems. |
+
+**Move on when** you can move a live capability out of a monolith with no downtime.
+
+### Stage 4 · Expert
+
+Master the distributed-systems theory, and failure.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 9 | [Designing Data-Intensive Applications, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098119058/) | Book · 672 pp | Replication, partitioning, transactions and consistency, fully revised in 2026. |
+| 10 | [Patterns of Distributed Systems](https://learning.oreilly.com/library/view/-/9780138222246/) | Book · 464 pp | Shows how real systems implement consensus, logs and leases, in code. |
+| 11 | [Building Resilient Distributed Systems](https://learning.oreilly.com/library/view/-/9781098163532/) | Book · 390 pp | Sam Newman on designing for failure and recovery. |
+
+**Move on when** you can predict how your system behaves when a network partition hits.
+
 # ***Books*** :books:
 
 [Building Microservices, 2nd Edition](https://learning.oreilly.com/library/view/building-microservices-2nd/9781492034018/) :star:
@@ -36,11 +89,17 @@ Designing, building, and evolving fine-grained, independently deployable service
 
 > Brendan Burns presents reusable patterns and components for building reliable distributed systems, container-first.
 
-[Designing Data-Intensive Applications](https://learning.oreilly.com/library/view/-/9781491903063/) :star:
+[Patterns of Distributed Systems](https://learning.oreilly.com/library/view/-/9780138222246/)
 
-<img src="https://learning.oreilly.com/covers/9781491903063/800w/" width="380" height="550" />
+<img src="https://learning.oreilly.com/covers/9780138222246/800w/" width="380" height="550" />
 
-> The essential foundation on the data systems beneath microservices — replication, partitioning, transactions, and consistency.
+> Unmesh Joshi documents the patterns inside systems like Kafka and Kubernetes — logs, leases, quorums, and consensus — with working code.
+
+[Designing Data-Intensive Applications, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098119058/) :star:
+
+<img src="https://learning.oreilly.com/covers/9781098119058/800w/" width="380" height="550" />
+
+> The essential foundation on the data systems beneath microservices — replication, partitioning, transactions, and consistency — fully revised in 2026.
 
 [Strategic Monoliths and Microservices: Driving Innovation Using Purposeful Architecture](https://learning.oreilly.com/library/view/strategic-monoliths-and/9780137355600/)
 
@@ -72,7 +131,7 @@ Designing, building, and evolving fine-grained, independently deployable service
 
 > Richards, Ford, and Gandhi catalogue the architecture styles and the mistakes that most often undermine them.
 
-[Architecture as Code](https://learning.oreilly.com/library/view/-/9798341640368/)
+[Architecture as Code](https://learning.oreilly.com/library/view/-/9798341640368/) — *forthcoming, due Mar 2027*
 
 <img src="https://learning.oreilly.com/covers/9798341640368/800w/" width="380" height="550" />
 

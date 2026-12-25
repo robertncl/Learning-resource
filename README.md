@@ -4,6 +4,8 @@
 
 Curated, expert-reviewed books and courses (sourced from O'Reilly), each with a short summary. :white_check_mark:
 
+Each O'Reilly subject page opens with a **learning path**: a short list of top picks in order, from beginner to expert, with a checkpoint for when to move on. The full catalogue follows. :dart:
+
 With the following subjects:
 
 * **AI** — foundations & math, machine/deep learning, generative AI, LLMs, and agents

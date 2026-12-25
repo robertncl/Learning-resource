@@ -4,6 +4,59 @@
 
 A curated path through modern artificial intelligence — from the math foundations and classic machine learning, through deep learning, to today's generative AI, large language models, and autonomous agents. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+You need working Python first; if you don't have it, do the beginner row of the [Python path](Programming.html).
+
+### Stage 1 · Beginner
+
+Learn what AI systems do, and the maths they rest on.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [How AI Works](https://learning.oreilly.com/library/view/-/9781098168568/) | Book · 192 pp | Short and free of jargon; gives you the vocabulary before any code. |
+| 2 | [The Essential Machine Learning Foundations](https://learning.oreilly.com/videos/-/9780137903245/) | Video · 28 h | Linear algebra, calculus, probability and statistics in one place. Watch only the parts you're missing. |
+
+**Move on when** you can explain training versus inference and follow what a loss function measures.
+
+### Stage 2 · Intermediate
+
+Train models, then build applications on top of large ones.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [Hands-On Machine Learning with Scikit-Learn and PyTorch](https://learning.oreilly.com/library/view/-/9798341607972/) | Book · 878 pp | The standard practitioner's text, now on PyTorch. Classic ML through to transformers. |
+| 4 | [Hands-On Large Language Models](https://learning.oreilly.com/library/view/-/9781098150952/) | Book · 428 pp | The clearest visual explanation of embeddings, attention and retrieval. |
+| 5 | [AI Engineering](https://learning.oreilly.com/library/view/-/9781098166298/) | Book · 534 pp | How to choose between prompting, RAG and fine-tuning. O'Reilly's most popular AI title. |
+
+**Move on when** you've trained a model, shipped a small RAG app, and can justify the approach you chose.
+
+### Stage 3 · Advanced
+
+Make AI systems dependable in production.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 6 | [Building Applications with AI Agents](https://learning.oreilly.com/library/view/-/9781098176495/) | Book · 354 pp | Planning, tools, memory and multi-agent orchestration, with the trade-offs. |
+| 7 | [Evals for AI Engineers](https://learning.oreilly.com/library/view/-/9798341660717/) | Book · 240 pp | Error analysis and LLM-as-judge: the skill that separates demos from products. |
+| 8 | [Designing Machine Learning Systems](https://learning.oreilly.com/library/view/-/9781098107956/) | Book · 386 pp | Data, deployment and monitoring. Predates the LLM boom, and the systems thinking still applies. |
+
+**Move on when** you run an AI application with an eval suite, monitoring and a rollback plan.
+
+### Stage 4 · Expert
+
+Work inside the model and the serving stack.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 9 | [Build a Large Language Model (From Scratch)](https://learning.oreilly.com/library/view/-/9781633437166/) | Book · 368 pp | Code attention, pretraining and fine-tuning yourself in PyTorch. |
+| 10 | [Build a DeepSeek Model (From Scratch)](https://learning.oreilly.com/library/view/-/9781633434325/) | Book · 320 pp | The next step up: mixture-of-experts, latent attention and reasoning training. |
+| 11 | [AI Systems Performance Engineering](https://learning.oreilly.com/library/view/-/9798341627772/) | Book · 1,062 pp | GPU, inference and distributed-training performance. Use it as a reference. |
+
+**Move on when** you can implement a transformer unaided and find the bottleneck in a slow inference service.
+
 # ***Books*** :books:
 
 ### Foundations & Math
@@ -158,13 +211,13 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Sinan Ozdemir on agent workflows, fine-tuning, optimization, and taking agentic systems to production.
 
-[Agent Memory](https://learning.oreilly.com/library/view/-/0642572370473/)
+[Agent Memory](https://learning.oreilly.com/library/view/-/0642572370473/) — *forthcoming, due Dec 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572370473/800w/" width="380" height="550" />
 
 > How to give agents durable short- and long-term memory — storage, retrieval, summarization, and forgetting strategies.
 
-[Skills for AI Agents](https://learning.oreilly.com/library/view/-/0642572327590/)
+[Agent Skills](https://learning.oreilly.com/library/view/-/0642572327590/)
 
 <img src="https://learning.oreilly.com/covers/0642572327590/800w/" width="380" height="550" />
 
@@ -182,7 +235,7 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Designing, orchestrating, and governing enterprise agents on Microsoft Foundry (Azure AI Foundry).
 
-[AI Agents with Java](https://learning.oreilly.com/library/view/-/0642572245856/)
+[AI Agents with Java](https://learning.oreilly.com/library/view/-/0642572245856/) — *forthcoming, due May 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572245856/800w/" width="380" height="550" />
 
@@ -218,7 +271,7 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Combining knowledge graphs with agentic retrieval so agents can reason over connected, structured enterprise data.
 
-[Building AI Agent Platforms](https://learning.oreilly.com/library/view/-/0642572243906/)
+[Building AI Agent Platforms](https://learning.oreilly.com/library/view/-/0642572243906/) — *forthcoming, due Aug 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572243906/800w/" width="380" height="550" />
 
@@ -268,13 +321,13 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > Use generative AI to design, generate, and maintain better software tests.
 
-[Agentic Engineering at Scale](https://learning.oreilly.com/library/view/-/0642572344306/)
+[Enterprise Agentic Engineering](https://learning.oreilly.com/library/view/-/0642572344306/) — *forthcoming, due Apr 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572344306/800w/" width="380" height="550" />
 
 > Chris Ford on what changes when whole engineering teams work through coding agents — workflows, review, and quality at scale.
 
-[Scalable AI Systems](https://learning.oreilly.com/library/view/-/0642572342883/)
+[Scalable AI Systems](https://learning.oreilly.com/library/view/-/0642572342883/) — *forthcoming, due Jul 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572342883/800w/" width="380" height="550" />
 
@@ -292,19 +345,19 @@ A curated path through modern artificial intelligence — from the math foundati
 
 > How cloud-native platform practices evolve for AI workloads — architecture, org design, and the migration path.
 
-[Securing AI Systems](https://learning.oreilly.com/library/view/-/0642572359133/)
+[Securing AI Systems](https://learning.oreilly.com/library/view/-/0642572359133/) — *forthcoming, due Oct 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572359133/800w/" width="380" height="550" />
 
 > Threat-modelling and defending LLM and agent systems — prompt injection, tool abuse, data exfiltration, and red teaming.
 
-[Agentic Engineering](https://learning.oreilly.com/library/view/-/0642572392291/) :star:
+[Agentic Engineering](https://learning.oreilly.com/library/view/-/0642572392291/) — *forthcoming, due Apr 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572392291/800w/" width="380" height="550" />
 
 > Addy Osmani on the discipline of building software with coding agents — specs, context, review loops, and keeping quality high.
 
-[AI-Native Software Engineering](https://learning.oreilly.com/library/view/-/0642572352530/)
+[AI-Native Software Engineering](https://learning.oreilly.com/library/view/-/0642572352530/) — *forthcoming, due Feb 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572352530/800w/" width="380" height="550" />
 
