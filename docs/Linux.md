@@ -4,6 +4,57 @@
 
 From first commands to kernel internals — a path through using, administering, and programming Linux. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+### Stage 1 · Beginner
+
+Get comfortable in the shell.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [The Linux Command Line, 3rd Edition](https://learning.oreilly.com/library/view/-/0642572230227/) | Book · 544 pp | From first command to shell scripts, updated in 2026. |
+| 2 | [Linux Fundamentals, 3rd Edition](https://learning.oreilly.com/videos/-/9780135465363/) | Video · 10 h | The video alternative, from Sander van Vugt. |
+
+**Move on when** you reach for a pipeline instead of a GUI and can write a simple script.
+
+### Stage 2 · Intermediate
+
+Understand the system, then administer it.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [How Linux Works, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098128913/) | Book · 464 pp | Explains boot, processes, storage and networking without hand-waving. |
+| 4 | [Learning Modern Linux](https://learning.oreilly.com/library/view/-/9781098108939/) | Book · 260 pp | Adds containers, systemd and current tooling. |
+| 5 | [Red Hat RHCSA RHEL 10 with Exam Labs](https://learning.oreilly.com/videos/-/9780135493137/) | Video · 15 h | Lab-driven administration on the current RHEL. Not on Red Hat? Take the LFCS course below. |
+
+**Move on when** you can build, secure and repair a server from the command line.
+
+### Stage 3 · Advanced
+
+Run Linux at scale and find out why it's slow.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 6 | [UNIX and Linux System Administration Handbook, 5th Edition](https://learning.oreilly.com/library/view/-/9780134278308/) | Book · 1,232 pp | The broadest reference there is. From 2017, so check specifics against current docs. |
+| 7 | [Linux Under the Hood, 2nd Edition](https://learning.oreilly.com/videos/-/9780138293321/) | Video · 12 h | Links what you see in the shell to what the kernel is doing. |
+| 8 | [Systems Performance, 2nd Edition](https://learning.oreilly.com/library/view/-/9780136821694/) | Book · 928 pp | Brendan Gregg's methodology for CPU, memory, disk and network analysis. |
+
+**Move on when** you can take a vague "it's slow" report to a measured root cause.
+
+### Stage 4 · Expert
+
+Program the system, and the kernel itself.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 9 | [System Programming in Linux](https://learning.oreilly.com/library/view/-/0642572230128/) | Book · 1,048 pp | Modern coverage of processes, threads, IPC and I/O. |
+| 10 | [Linux Kernel Programming - Second Edition](https://learning.oreilly.com/library/view/-/9781803232225/) | Book · 826 pp | Write and debug your own kernel modules. |
+| 11 | [Learning eBPF](https://learning.oreilly.com/library/view/-/9781098135119/) | Book · 234 pp | Safe, programmable kernel hooks: the basis of modern tracing, networking and security tools. |
+
+**Move on when** you can write a kernel module or eBPF program and explain its risks.
+
 # ***Books*** :books:
 
 ### Fundamentals & Command Line
@@ -113,6 +164,12 @@ From first commands to kernel internals — a path through using, administering,
 <img src="https://learning.oreilly.com/covers/9781803232225/800w/" width="380" height="550" />
 
 > A hands-on guide to writing kernel modules and drivers, covering the modern kernel build, memory, and synchronization.
+
+[Learning eBPF](https://learning.oreilly.com/library/view/-/9781098135119/)
+
+<img src="https://learning.oreilly.com/covers/9781098135119/800w/" width="380" height="550" />
+
+> Liz Rice's concise, hands-on introduction to programming the kernel safely with eBPF for tracing, networking, and security.
 
 [Embedded Linux Development Using Yocto Project - Fourth Edition](https://learning.oreilly.com/library/view/-/9781806695072/)
 

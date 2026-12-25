@@ -4,6 +4,108 @@
 
 Focused on the two areas this repo prioritises — **Application Security** (secure coding, APIs, supply chain, policy-as-code) and **Azure Cloud Security** (Defender, Sentinel, SC-100/SC-200) — with a lean set of cloud-security foundations and a curated news/tools list at the end. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+Two tracks. Take **Application Security** if you write software, **Azure Cloud Security** if you run it; the advanced stages overlap.
+
+## Application Security track
+
+### Stage 1 · Beginner
+
+Recognise the common vulnerabilities and why they happen.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [Grokking Web Application Security](https://learning.oreilly.com/library/view/-/9781633438262/) | Book · 336 pp | The gentlest serious introduction, organised around real attacks and their fixes. |
+| 2 | [Software Security for Developers](https://learning.oreilly.com/library/view/-/9781617298585/) | Book · 360 pp | Carries those ideas into everyday code and design. |
+
+**Move on when** you can explain the OWASP Top 10 and spot an injection flaw in code review.
+
+### Stage 2 · Intermediate
+
+Attack and defend web apps and APIs.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [Web Application Security, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098143923/) | Book · 444 pp | Recon, offence and defence in one book. |
+| 4 | [Secure APIs](https://learning.oreilly.com/library/view/-/9781633436633/) | Book · 376 pp | Tokens, authorization and gateways done properly. |
+
+**Move on when** you've worked through the core labs in the free PortSwigger Web Security Academy (linked below).
+
+### Stage 3 · Advanced
+
+Design against real attackers, and secure the pipeline.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 5 | [Hacking APIs](https://learning.oreilly.com/library/view/-/9781098130244/) | Book · 368 pp | Hands-on API testing from the attacker's side. |
+| 6 | [Threat-Driven Software Development](https://learning.oreilly.com/library/view/-/9780135567289/) | Book · 401 pp | Starts from how real threat actors operate. Written at Microsoft. |
+| 7 | [Software Supply Chain Security](https://learning.oreilly.com/library/view/-/9781098133696/) | Book · 244 pp | Dependencies, SBOMs, signing and provenance. |
+
+**Move on when** you can threat-model a service and verify where its artifacts came from.
+
+### Stage 4 · Expert
+
+Build security controls other teams rely on.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 8 | [Authorization in Action](https://learning.oreilly.com/library/view/-/9781633435179/) | Book · 464 pp | RBAC, ABAC, ReBAC and policy engines, compared in depth. |
+| 9 | [Policy as Code](https://learning.oreilly.com/library/view/-/9781098139179/) | Book · 556 pp | Enforces guardrails automatically across pipelines and clusters. |
+
+**Move on when** your controls are automated, tested and used by teams you've never met.
+
+## Azure Cloud Security track
+
+AZ-500 was retired on 31 August 2026, so this track is built on SC-900, SC-300, SC-200 and SC-100.
+
+### Stage 1 · Beginner
+
+Learn cloud security basics and Microsoft's security vocabulary.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [Exam Ref SC-900 Microsoft Security, Compliance, and Identity Fundamentals, 2nd Edition](https://learning.oreilly.com/library/view/-/9780138363727/) | Book · 193 pp | A short map of Entra, Defender, Sentinel and Purview. |
+| 2 | [Learning Cloud Security](https://learning.oreilly.com/library/view/-/9781098179410/) | Book · 336 pp | The provider-neutral concepts behind those products. |
+
+**Move on when** you can describe shared responsibility and Zero Trust with Azure examples.
+
+### Stage 2 · Intermediate
+
+Get identity right, then harden workloads.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [Microsoft Identity and Access Administrator SC-300 Exam Guide - Second Edition](https://learning.oreilly.com/library/view/-/9781836200390/) | Book · 594 pp | Identity is the real perimeter in Azure. Covers Entra ID in depth. |
+| 4 | [Practical Cloud Security, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098148164/) | Book · 230 pp | Concise advice on data, assets, detection and response. |
+
+**Move on when** you can replace standing admin access with conditional, just-in-time access.
+
+### Stage 3 · Advanced
+
+Detect, respond, and build secure Azure applications.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 5 | [Exam Ref SC-200 Microsoft Security Operations Analyst, 2nd Edition](https://learning.oreilly.com/library/view/-/9780135590805/) | Book · 323 pp | Sentinel and Defender for security operations, updated in 2026. |
+| 6 | [Microsoft Sentinel Security Operations](https://learning.oreilly.com/videos/-/9781808653292/) | Video · 12 h | Hands-on KQL hunting, analytics rules and automation. |
+| 7 | [Designing and Developing Secure Azure Solutions](https://learning.oreilly.com/library/view/-/9780137908790/) | Book · 528 pp | Joins both tracks: threat modelling, secure code and Azure services. From 2022, so check product names. |
+
+**Move on when** you can write a KQL detection and trace an alert back to its cause.
+
+### Stage 4 · Expert
+
+Set security strategy for an organisation.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 8 | [Microsoft Cybersecurity Architect Exam Ref SC-100 - Second Edition](https://learning.oreilly.com/library/view/-/9781836208518/) | Book · 300 pp | End-to-end Zero Trust strategy, governance and operations. |
+| 9 | [Security Architecture for Hybrid Cloud](https://learning.oreilly.com/library/view/-/9781098157760/) | Book · 476 pp | A repeatable method for documenting and defending an architecture. |
+
+**Move on when** you can present a multi-year security architecture and its trade-offs to leadership.
+
 # ***Books*** :books:
 
 ### Application Security
@@ -13,6 +115,12 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 <img src="https://learning.oreilly.com/covers/9781617298585/800w/" width="380" height="550" />
 
 > A developer-first guide to building security in — common vulnerability classes, secure coding, and defensive design patterns.
+
+[Grokking Web Application Security](https://learning.oreilly.com/library/view/-/9781633438262/) :star:
+
+<img src="https://learning.oreilly.com/covers/9781633438262/800w/" width="380" height="550" />
+
+> Malcolm McDonald's friendly introduction to how web apps are attacked and how to defend them — the place to start.
 
 [Web Application Security, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098143923/) :star:
 
@@ -76,6 +184,12 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 
 ### Azure Cloud Security
 
+[Exam Ref SC-900 Microsoft Security, Compliance, and Identity Fundamentals, 2nd Edition](https://learning.oreilly.com/library/view/-/9780138363727/)
+
+<img src="https://learning.oreilly.com/covers/9780138363727/800w/" width="380" height="550" />
+
+> Microsoft Press's short guide to the SC-900 exam — Entra, Defender, Sentinel, and Purview at a beginner's level.
+
 [Microsoft Cybersecurity Architect Exam Ref SC-100 - Second Edition](https://learning.oreilly.com/library/view/-/9781836208518/) :star:
 
 <img src="https://learning.oreilly.com/covers/9781836208518/800w/" width="380" height="550" />
@@ -105,6 +219,12 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 <img src="https://learning.oreilly.com/covers/9781836200390/800w/" width="380" height="550" />
 
 > Identity, access, and governance with Microsoft Entra ID — the foundation of Azure security — mapped to the SC-300 exam.
+
+[Designing and Developing Secure Azure Solutions](https://learning.oreilly.com/library/view/-/9780137908790/) :star:
+
+<img src="https://learning.oreilly.com/covers/9780137908790/800w/" width="380" height="550" />
+
+> Michael Howard and colleagues on threat modelling, secure coding, and hardening Azure services — application and cloud security in one book.
 
 [Microsoft Defender for Endpoint in Depth - Second Edition](https://learning.oreilly.com/library/view/-/9781837026111/)
 
@@ -199,12 +319,6 @@ Focused on the two areas this repo prioritises — **Application Security** (sec
 > Ian Neil's guide to the new Security+ SY0-801 exam.
 
 # ***Courses*** :computer:
-
-[AZ-500: Microsoft Azure Security Technologies](https://learning.oreilly.com/course/az-500-microsoft-azure/9781836207214/) :star:
-
-<img src="https://learning.oreilly.com/covers/9781836207214/800w/" width="380" height="550" />
-
-> Hands-on Azure security training — identity and access, platform protection, data security, and security operations.
 
 [SC-200 Microsoft Security Operations Analyst](https://learning.oreilly.com/videos/-/9781836201632/)
 

@@ -4,6 +4,57 @@
 
 Provision and manage infrastructure through versioned, reviewable code — with Terraform/OpenTofu, configuration management with Ansible, and multi-language IaC with Pulumi. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+You need a cloud account and basic cloud knowledge; the beginner stage of the [Cloud path](cloud.html) is enough.
+
+### Stage 1 · Beginner
+
+Provision real infrastructure from code.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 1 | [Terraform Fundamentals](https://learning.oreilly.com/videos/-/0636920930549/) | Video · 5 h | A short, hands-on start. |
+| 2 | [Terraform: Up and Running, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098116736/) | Book · 460 pp | The standard introduction, and O'Reilly's most popular Terraform title. |
+
+**Move on when** you can create, change and destroy an environment without opening the console.
+
+### Stage 2 · Intermediate
+
+Validate your Terraform, and add configuration management.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 3 | [HashiCorp Certified Terraform Associate (004)](https://learning.oreilly.com/videos/-/9780135909560/) | Video · 23 h | Labs for the current version of the exam. |
+| 4 | [Ansible: Up and Running, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098109141/) | Book · 472 pp | Configures what Terraform creates. |
+| 5 | [Ansible: From Basics to Guru, 2nd Edition](https://learning.oreilly.com/videos/-/9780135460771/) | Video · 14 h | The video alternative, more recent than the book. |
+
+**Move on when** you can pass the Terraform Associate exam and write a reusable Ansible role.
+
+### Stage 3 · Advanced
+
+Design infrastructure code that survives change.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 6 | [Infrastructure as Code, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098150341/) | Book · 436 pp | Tool-neutral principles for structuring, testing and delivering stacks. |
+| 7 | [Terraform in Depth](https://learning.oreilly.com/library/view/-/9781633438002/) | Book · 504 pp | Internals, testing and module design, including OpenTofu. |
+
+**Move on when** your modules are versioned, tested and delivered through a pipeline.
+
+### Stage 4 · Expert
+
+Support many teams, and look beyond HCL.
+
+| # | Resource | Format | Why this one |
+|---|---|---|---|
+| 8 | [Terraform at Scale](https://learning.oreilly.com/library/view/-/9798341649705/) | Book · 494 pp | Module strategy, state and governance across an organisation. |
+| 9 | [Infrastructure as Code with Pulumi](https://learning.oreilly.com/library/view/-/9781835467527/) | Book · 384 pp | Shows what changes when infrastructure is written in a general-purpose language. |
+
+**Move on when** other teams provision safely through what you've built, without asking you.
+
 # ***Books*** :books:
 
 ### Foundations
@@ -69,6 +120,12 @@ Provision and manage infrastructure through versioned, reviewable code — with 
 <img src="https://learning.oreilly.com/covers/9780135909560/800w/" width="380" height="550" />
 
 > The latest exam-prep course for the Terraform Associate certification, with hands-on labs.
+
+[Terraform Fundamentals](https://learning.oreilly.com/videos/-/0636920930549/)
+
+<img src="https://learning.oreilly.com/covers/0636920930549/800w/" width="380" height="550" />
+
+> Sean P. Kane's short, hands-on introduction to Terraform for newcomers to infrastructure as code.
 
 [Terraform in AWS from Basics to Guru (Video Collection)](https://learning.oreilly.com/videos/-/9780135378618/)
 

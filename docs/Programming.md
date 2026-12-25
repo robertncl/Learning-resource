@@ -4,6 +4,66 @@
 
 A focused collection for the four languages this repo prioritises — **Python, JavaScript/TypeScript, Java, and Go** — preceded by a short shelf of language-agnostic foundations. :star: marks standout, widely recommended titles.
 
+# ***Learning Path*** :dart:
+
+A short, ordered route through the catalogue below: start at your level and move on when the checkpoint feels easy. Every pick is out now and has its full entry further down the page.
+
+Pick **one** language and follow it down; run the foundations alongside. Each language is ready to use at work from the intermediate row.
+
+### Foundations (any language)
+
+| Level | Resource | Format | Why this one |
+|---|---|---|---|
+| **Beginner** | [Head First Algorithms and Data Structures](https://learning.oreilly.com/library/view/-/9781098174071/) | Book · 518 pp | Visual and hands-on; no computer science background needed. |
+| **Intermediate** | [Test Driven Development: By Example](https://learning.oreilly.com/library/view/-/0321146530/) | Book · 240 pp | The habit that makes later refactoring safe. From 2002 and still the clearest account. |
+| **Advanced** | [Modern Software Engineering](https://learning.oreilly.com/library/view/-/9780137314942/) | Book · 256 pp | How to manage complexity and learn faster as systems grow. |
+| **Expert** | [The Art of Computer Programming, Vol 1](https://learning.oreilly.com/library/view/-/9780321635754/) | Book · 672 pp | Rigorous analysis of algorithms. Study it slowly, exercises included. |
+
+### Python
+
+| Level | Resource | Format | Why this one |
+|---|---|---|---|
+| **Beginner** | [Python Crash Course, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098156664/) | Book · 552 pp | The most popular Python book on O'Reilly: basics, then three real projects. |
+| **Intermediate** | [Effective Python, 3rd Edition](https://learning.oreilly.com/library/view/-/9780138172398/) | Book · 672 pp | 125 focused items that turn working code into good code. |
+| **Advanced** | [Fluent Python, 2nd Edition](https://learning.oreilly.com/library/view/-/9781492056348/) | Book · 1,014 pp | How the language really works, from the data model to metaprogramming. |
+|  | [Architecture Patterns with Python](https://learning.oreilly.com/library/view/-/9781492052197/) | Book · 301 pp | Structuring larger applications with DDD, TDD and events. |
+| **Expert** | [High Performance Python, 3rd Edition](https://learning.oreilly.com/library/view/-/9781098165956/) | Book · 524 pp | Profile first, then fix with NumPy, compilation or parallelism. |
+|  | [Python Concurrency with asyncio](https://learning.oreilly.com/library/view/-/9781617298660/) | Book · 376 pp | A thorough grounding in async, threads and processes. |
+
+### JavaScript & TypeScript
+
+| Level | Resource | Format | Why this one |
+|---|---|---|---|
+| **Beginner** | [JavaScript Crash Course](https://learning.oreilly.com/library/view/-/9781098168797/) | Book · 376 pp | Fast and project-driven. |
+|  | [Modern JavaScript from the Beginning - Second Edition](https://learning.oreilly.com/videos/-/9781805127826/) | Video · 37 h | The video alternative, and O'Reilly's most popular JavaScript course. |
+| **Intermediate** | [Eloquent JavaScript, 4th Edition](https://learning.oreilly.com/library/view/-/9781098182502/) | Book · 456 pp | Deepens how you think in the language. |
+|  | [Learning TypeScript](https://learning.oreilly.com/library/view/-/9781098110321/) | Book · 320 pp | The clearest route from JavaScript to types. |
+| **Advanced** | [Effective TypeScript, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098155056/) | Book · 404 pp | Specific, practical advice for real codebases. |
+|  | [Learning JavaScript Design Patterns, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098139865/) | Book · 298 pp | Patterns for maintainable apps, including React. |
+| **Expert** | [Fluent React](https://learning.oreilly.com/library/view/-/9781098138707/) | Book · 336 pp | Reconciliation, concurrency and server components from the inside. |
+|  | [Expert JavaScript](https://learning.oreilly.com/videos/-/9780137333134/) | Video · 5 h | Language internals for experienced developers. |
+
+### Java
+
+| Level | Resource | Format | Why this one |
+|---|---|---|---|
+| **Beginner** | [Head First Java, 3rd Edition](https://learning.oreilly.com/library/view/-/9781492091646/) | Book · 754 pp | The friendliest way in, and the most popular beginner Java book on O'Reilly. |
+| **Intermediate** | [Effective Java, 3rd Edition](https://learning.oreilly.com/library/view/-/9780134686097/) | Book · 416 pp | The one book every working Java developer should read. Stops at Java 9; the advice holds. |
+| **Advanced** | [The Well-Grounded Java Developer, Second Edition](https://learning.oreilly.com/library/view/-/9781617298875/) | Book · 704 pp | The JVM, modern features and the wider ecosystem. |
+|  | [Modern Concurrency in Java](https://learning.oreilly.com/library/view/-/9781098165406/) | Book · 336 pp | Virtual threads and structured concurrency. |
+| **Expert** | [Optimizing Cloud Native Java, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098149338/) | Book · 496 pp | JVM internals and performance on containers and Kubernetes. |
+
+### Go
+
+| Level | Resource | Format | Why this one |
+|---|---|---|---|
+| **Beginner** | [Learning Go, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098139285/) | Book · 494 pp | Teaches idiomatic Go from the start. A third edition is due in April 2027. |
+| **Intermediate** | [100 Go Mistakes and How to Avoid Them](https://learning.oreilly.com/library/view/-/9781617299599/) | Book · 384 pp | The fastest way past the common traps. |
+| **Advanced** | [Ultimate Go Programming, Second Edition](https://learning.oreilly.com/videos/-/9780135261651/) | Video · 17 h | Memory, data semantics and concurrency explained properly. |
+|  | [Network Programming with Go](https://learning.oreilly.com/library/view/-/9781098128890/) | Book · 392 pp | Applies Go where it's strongest. |
+| **Expert** | [Efficient Go](https://learning.oreilly.com/library/view/-/9781098105709/) | Book · 502 pp | Measurement-led optimisation of latency, memory and cost. |
+|  | [Ultimate Go: Advanced Concepts](https://learning.oreilly.com/videos/-/9780135339503/) | Video · 15 h | Concurrency patterns, profiling and tracing in production. |
+
 # ***Books*** :books:
 
 ### General & Foundations
@@ -94,6 +154,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > Luciano Ramalho's deep dive into idiomatic, effective Python — data models, functions as objects, concurrency, and metaprogramming.
 
+[Architecture Patterns with Python](https://learning.oreilly.com/library/view/-/9781492052197/)
+
+<img src="https://learning.oreilly.com/covers/9781492052197/800w/" width="380" height="550" />
+
+> Harry Percival and Bob Gregory on structuring larger Python applications with domain-driven design, TDD, and event-driven patterns.
+
 [Effective Python: 125 Specific Ways to Write Better Python, 3rd Edition](https://learning.oreilly.com/library/view/-/9780138172398/) :star:
 
 <img src="https://learning.oreilly.com/covers/9780138172398/800w/" width="380" height="550" />
@@ -174,6 +240,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > Dan Vanderkam's 80+ specific tips for using TypeScript's type system effectively in real codebases.
 
+[Learning TypeScript](https://learning.oreilly.com/library/view/-/9781098110321/) :star:
+
+<img src="https://learning.oreilly.com/covers/9781098110321/800w/" width="380" height="550" />
+
+> Josh Goldberg's step-by-step introduction to TypeScript for JavaScript developers — the best starting point before the advanced titles.
+
 [Total TypeScript](https://learning.oreilly.com/library/view/-/0642572230289/)
 
 <img src="https://learning.oreilly.com/covers/0642572230289/800w/" width="380" height="550" />
@@ -246,18 +318,6 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > Build full-stack AI agent applications with Next.js and TypeScript.
 
-[Pro Spring 7 Volume I](https://learning.oreilly.com/library/view/-/9798868825927/)
-
-<img src="https://learning.oreilly.com/covers/9798868825927/800w/" width="380" height="550" />
-
-> The in-depth guide to Spring Framework 7 core components and configuration for backend applications.
-
-[Spring Boot and Angular - Second Edition](https://learning.oreilly.com/library/view/-/9781806114016/)
-
-<img src="https://learning.oreilly.com/covers/9781806114016/800w/" width="380" height="550" />
-
-> Full-stack development pairing a Spring Boot backend with an Angular frontend.
-
 ### Java
 
 [Learning Java, 6th Edition](https://learning.oreilly.com/library/view/learning-java-6th/9781098145521/) :star:
@@ -265,6 +325,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9781098145521/800w/" width="380" height="550" />
 
 > A thorough, up-to-date introduction to the Java language and platform, suitable for newcomers and reference alike.
+
+[Head First Java, 3rd Edition](https://learning.oreilly.com/library/view/-/9781492091646/) :star:
+
+<img src="https://learning.oreilly.com/covers/9781492091646/800w/" width="380" height="550" />
+
+> The classic brain-friendly introduction to Java and object-oriented programming, updated for modern Java.
 
 [Core Java, Vol. I: Fundamentals, 14th Edition](https://learning.oreilly.com/library/view/-/9780135558553/) :star:
 
@@ -308,6 +374,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > Scott Oaks on diagnosing and tuning JVM performance — garbage collection, JIT, threading, and memory.
 
+[Optimizing Cloud Native Java, 2nd Edition](https://learning.oreilly.com/library/view/-/9781098149338/)
+
+<img src="https://learning.oreilly.com/covers/9781098149338/800w/" width="380" height="550" />
+
+> Ben Evans and James Gough on JVM internals, garbage collection, and measuring performance in cloud and container deployments.
+
 [Java in a Nutshell, 9th Edition](https://learning.oreilly.com/library/view/-/0642572255992/)
 
 <img src="https://learning.oreilly.com/covers/0642572255992/800w/" width="380" height="550" />
@@ -319,6 +391,18 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9781807427115/800w/" width="380" height="550" />
 
 > Getting productive with Spring Boot 4 — web apps, data access, security, testing, and deployment.
+
+[Pro Spring 7 Volume I](https://learning.oreilly.com/library/view/-/9798868825927/)
+
+<img src="https://learning.oreilly.com/covers/9798868825927/800w/" width="380" height="550" />
+
+> The in-depth guide to Spring Framework 7 core components and configuration for backend applications.
+
+[Spring Boot and Angular - Second Edition](https://learning.oreilly.com/library/view/-/9781806114016/)
+
+<img src="https://learning.oreilly.com/covers/9781806114016/800w/" width="380" height="550" />
+
+> Full-stack development pairing a Spring Boot backend with an Angular frontend.
 
 ### Go
 
@@ -352,7 +436,7 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > Build secure, performant networked services in Go, from sockets and protocols up to production concerns.
 
-[Learning Go, 3rd Edition](https://learning.oreilly.com/library/view/-/0642572348533/) :star:
+[Learning Go, 3rd Edition](https://learning.oreilly.com/library/view/-/0642572348533/) — *forthcoming, due Apr 2027*
 
 <img src="https://learning.oreilly.com/covers/0642572348533/800w/" width="380" height="550" />
 
@@ -474,12 +558,6 @@ A focused collection for the four languages this repo prioritises — **Python, 
 
 > Build a full-stack React app with Next.js — routing, data fetching, and deployment.
 
-[Java Fundamentals with Paul Deitel, 3rd Edition](https://learning.oreilly.com/videos/-/9780135353134/)
-
-<img src="https://learning.oreilly.com/covers/9780135353134/800w/" width="380" height="550" />
-
-> Paul Deitel's live-code video course on modern Java, from fundamentals to recent language features.
-
 ### Java
 
 [The Complete Java Developer Course: From Beginner to Master](https://learning.oreilly.com/course/the-complete-java/9781801075190/)
@@ -487,6 +565,12 @@ A focused collection for the four languages this repo prioritises — **Python, 
 <img src="https://learning.oreilly.com/covers/9781801075190/800w/" width="380" height="550" />
 
 > An end-to-end course taking you from Java basics to building real applications, including Spring fundamentals.
+
+[Java Fundamentals with Paul Deitel, 3rd Edition](https://learning.oreilly.com/videos/-/9780135353134/)
+
+<img src="https://learning.oreilly.com/covers/9780135353134/800w/" width="380" height="550" />
+
+> Paul Deitel's live-code video course on modern Java, from fundamentals to recent language features.
 
 [Java Multithreading and Parallel Programming Masterclass](https://learning.oreilly.com/videos/-/9781804619377/)
 
